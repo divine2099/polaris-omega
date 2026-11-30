@@ -23,9 +23,10 @@
     <a class="brand" href="#top"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path class="mk2" d="M12 6.3 13.1 10.9 17.7 12 13.1 13.1 12 17.7 10.9 13.1 6.3 12 10.9 10.9Z" transform="rotate(45 12 12)"/><path class="mk1" d="M12 .8 13.6 10.4 23.2 12 13.6 13.6 12 23.2 10.4 13.6.8 12 10.4 10.4Z"/></svg><span>Polaris Omega</span><span class="ver">Testnet</span></a>
     <nav class="nav-links" aria-label="Sections">
       <a class="nav-sec sm" href="#what">What</a>
+      <a class="nav-sec sm" href="#thinking">Plan</a>
       <a class="nav-sec sm" href="#how">How</a>
-      <a class="nav-sec sm" href="#log">Log</a>
       <a class="nav-sec sm" href="#competition">Competition</a>
+      <a class="nav-sec sm" href="#log">Progress</a>
       <a class="nav-sec sm" href="#milestones">Milestones</a>
       <a href="architecture.html">Architecture</a>
       <a class="nav-cta" href="#help">Work with me →</a>
@@ -49,7 +50,7 @@
       <div class="lede">
         <p>It finds the same asset priced differently on two chains, and checks every trade exactly against the chain before sending it.</p>
         <p><strong>Its edge is between chains.</strong> There the winner is whoever holds inventory on both sides and prices both correctly, not whoever bids the most to be first into a block.</p>
-        <p>Built by Jamike Divine, a solo builder working with an AI system. Proven on a public test network; not yet traded with real money.</p>
+        <p>Designed and built by Jamike Divine, working with an AI system that lets one builder move at the pace of a team. Proven on a public test network; the next step is live trading, and a partner gets it there faster.</p>
       </div>
       <div class="actions">
         <a class="btn btn-primary" href="#help">Work with me →</a>
@@ -85,7 +86,7 @@
           <div class="stat"><div class="v">5</div><span class="l">Chains the system is built for</span></div>
           <div class="stat"><div class="v">1</div><span class="l">Public test network traded, exact to the smallest unit</span></div>
           <div class="stat"><div class="v">14 / 59</div><span class="l">Capabilities that have run on live chain data</span></div>
-          <div class="stat"><div class="v warn">0</div><span class="l">Real-money trades so far</span></div>
+          <div class="stat"><div class="v">+2 wk</div><span class="l">From a server to running beside a live node</span></div>
         </div>
       </div>
     </section>
@@ -105,7 +106,7 @@
             <li>No loan can span two chains, so it needs <b>real capital resting on each side</b>.</li>
             <li>It does not need to be first. Gaps between chains last many blocks, not one.</li>
             <li>It competes on pricing both chains correctly, checking every leg exactly and moving inventory cheaply.</li>
-          </ul><div class="chips"><i class="chip live">Plans live candidates</i><i class="chip built">Waits on capital</i></div></div>
+          </ul><div class="chips"><i class="chip live">Plans live candidates</i><i class="chip built">Ready for capital</i></div></div>
         <div class="card wide"><span class="k">The solver layer · inside engine 2</span><h3>Moving its own inventory, and later filling other people's orders</h3>
           <ul class="points">
             <li>Speaks the order formats of the solver and bridge networks exactly, and uses them to move its own inventory between chains.</li>
@@ -114,9 +115,45 @@
           </ul></div>
       </div>
     </section>
-
+    <section class="section" id="thinking">
+      <div class="section-head"><span class="section-num">#02</span><h2 class="section-title">Where it is going</h2><span class="section-note">The plan, November 2026</span></div>
+      <p class="section-intro">The plan goes well beyond the trades everyone looks for: find gaps by their cause, prove them on real history, and run every part as one loop in which each result makes the next decision better. The system climbs in stages, from single-chain trades that need no capital, to cross-chain trading with capital on each side, to speed-sensitive trades, and finally to providing liquidity as a market maker.</p>
+      <div class="fig-pair">
+        <figure class="figure" aria-labelledby="fig-loop-cap">
+          <svg viewBox="0 0 320 320" role="img" aria-label="The loop: map, vet, declare, find, prove, decide, route, execute, record, learn">
+            <circle class="ln-soft" cx="160" cy="160" r="112"/>
+            <g class="orbit"><circle class="f-green" cx="160" cy="48" r="5"/></g>
+            <g>
+              <circle class="f-elev" cx="160" cy="48" r="4"/><text x="160" y="32" text-anchor="middle" class="t-sm t-hi">map</text>
+              <circle class="f-elev" cx="226" cy="69" r="4"/><text x="238" y="62" class="t-sm">vet</text>
+              <circle class="f-elev" cx="267" cy="125" r="4"/><text x="279" y="122" class="t-sm">declare</text>
+              <circle class="f-elev" cx="267" cy="195" r="4"/><text x="279" y="204" class="t-sm">find</text>
+              <circle class="f-elev" cx="226" cy="251" r="4"/><text x="238" y="264" class="t-sm t-green">prove</text>
+              <circle class="f-elev" cx="160" cy="272" r="4"/><text x="160" y="294" text-anchor="middle" class="t-sm">decide</text>
+              <circle class="f-elev" cx="94" cy="251" r="4"/><text x="82" y="264" text-anchor="end" class="t-sm">route</text>
+              <circle class="f-elev" cx="53" cy="195" r="4"/><text x="41" y="204" text-anchor="end" class="t-sm">execute</text>
+              <circle class="f-elev" cx="53" cy="125" r="4"/><text x="41" y="122" text-anchor="end" class="t-sm">record</text>
+              <circle class="f-elev" cx="94" cy="69" r="4"/><text x="82" y="62" text-anchor="end" class="t-sm">learn</text>
+            </g>
+            <text x="160" y="154" text-anchor="middle" class="t-hi t-lg">one loop</text>
+            <text x="160" y="174" text-anchor="middle" class="t-dim">exact simulation decides</text>
+          </svg>
+          <figcaption class="fig-cap" id="fig-loop-cap"><b>One loop holds it together.</b> Map the market, vet what is found, declare it, find opportunities, prove each by exact simulation, decide under the risk limits, route, execute, record, and learn from the record.</figcaption>
+        </figure>
+        <div class="cards one">
+          <div class="card"><span class="k">Finding</span><h3>Look for why a gap exists</h3><p>Price gaps have a small number of causes, such as two markets that update on different clocks, or one asset priced under two different rules. The system is moving to search by cause rather than by the patterns everyone scans, so a known strategy becomes a label on what was found, and a profitable path that matches no known pattern is recorded rather than missed.</p><div class="chips"><i class="chip design">Designed</i></div></div>
+          <div class="card"><span class="k">Protection</span><h3>Hedge the book, not each trade</h3><p>A perpetual-futures venue was researched as a hedge. Its fee is the size of the gaps, so hedging every trade would spend the edge. Hedging the inventory's net exposure, and capping a leg that settles alone, does not.</p><div class="chips"><i class="chip design">Researching</i></div></div>
+          <div class="card"><span class="k">Evidence</span><h3>Prove it on real-network history first</h3><p>Replay past blocks through the same exact simulator and label every opportunity: who took it, how, and what they paid. Real-market evidence with no capital at risk.</p><div class="chips"><i class="chip built">Next milestone</i></div></div>
+        </div>
+      </div>
+      <div class="cards three">
+        <div class="card"><span class="k">Learning</span><h3>A model that can only miss</h3><p>History trains a model that suggests where to look. The simulation and the safety checks decide, so a wrong suggestion costs a missed trade, never a bad one.</p><div class="chips"><i class="chip design">Designed</i></div></div>
+        <div class="card"><span class="k">Coverage</span><h3>The whole market, vetted continuously</h3><p>Protocols are discovered from the chains and quarantined until checked. Any upgrade to one in use stops trading on it until reviewed.</p><div class="chips"><i class="chip live">Upgrade watch: live</i><i class="chip design">Discovery: designed</i></div></div>
+        <div class="card"><span class="k">Capital</span><h3>Funding forms that never leave the owner</h3><p>A vault per chain is built. Borrowing through that vault's role, delegated credit, and a partner's own vault with the split paid on chain are designed.</p><div class="chips"><i class="chip live">Vault: built</i><i class="chip design">The rest: designed</i></div></div>
+      </div>
+    </section>
     <section class="section" id="how">
-      <div class="section-head"><span class="section-num">#02</span><h2 class="section-title">How it is built</h2><span class="section-note"><a href="architecture.html" class="more">Full architecture →</a></span></div>
+      <div class="section-head"><span class="section-num">#03</span><h2 class="section-title">How it is built</h2><span class="section-note"><a href="architecture.html" class="more">Full architecture →</a></span></div>
       <div class="cards">
         <div class="card"><h3>Built to run inside the node</h3><p>Most bots ask a node for data over the network and are always a little behind. This is built to run as an extension inside the node software on Ethereum, Base and Optimism, and beside the node on the same machine on Arbitrum and BNB Chain. Until the servers exist it reads over the network.</p></div>
         <div class="card"><h3>Every trade simulated exactly</h3><p>Before anything is sent, the trade is run against the chain's current state on the same virtual machine the chain uses. If the result is off by the smallest unit, it is not sent.</p></div>
@@ -130,26 +167,6 @@
         <div class="card"><span class="k">Solver rails</span><div class="tags"><span>CoW Protocol</span><span>UniswapX</span><span>Across</span><span>deBridge</span></div></div>
       </div>
     </section>
-
-    <section class="section" id="log">
-      <div class="section-head"><span class="section-num">#03</span><h2 class="section-title">What has happened</h2><span class="section-note">Real networks, test network</span></div>
-      <div class="figure capbar" aria-label="59 capabilities by stage">
-        <div class="bar" role="img" aria-label="3 research-gated, 22 designed, 12 built, 8 wired, 11 run on live chain data, 3 sent on testnet, 0 live on mainnet"><span class="s-gate"></span><span class="s-design"></span><span class="s-built"></span><span class="s-wired"></span><span class="s-ran"></span><span class="s-sent"></span></div>
-        <div class="keys"><span><i class="s-sent"></i><b>3</b> sent transactions on a test network</span><span><i class="s-ran"></i><b>11</b> ran on live chain data</span><span><i class="s-wired"></i><b>8</b> switched on</span><span><i class="s-built"></i><b>12</b> built, not switched on</span><span><i class="s-design"></i><b>22</b> designed</span><span><i class="s-gate"></i><b>3</b> waiting on research</span></div>
-        <p class="fig-cap"><b>All 59 capabilities, by how far each has got.</b> Each stage is worked out from the code, from what the running program calls and from its own records every time the project is built, never typed in. None is live with real money yet.</p>
-      </div>
-      <div class="rows">
-        <div class="row"><span class="when">2026-10</span><div class="what"><b>Dry runs on five real networks <span class="status ok">Ran</span></b><p>The whole path, from a new block to a trade ready to sign, ran on the live heads of all five real networks, sending nothing. Every refusal was recorded with its reason.</p></div></div>
-        <div class="row"><span class="when">2026-10</span><div class="what"><b>First live trades <span class="status ok">Landed</span></b><p>Found, simulated, signed and landed arbitrage trades on Base's public test network, each landed trade profitable after gas and every receipt field checked against the chain. Reverted attempts are counted too, because a revert still costs gas.</p></div></div>
-        <div class="row"><span class="when">2026-11</span><div class="what"><b>The same asset, proven across chains <span class="status ok">Ran</span></b><p>Before it compares a price on two chains, the system proves from the chains themselves that the two tokens are one asset. Most assets it sees on several chains are proven; the rest are refused for cross-chain work until they are.</p></div></div>
-        <div class="row"><span class="when">2026-11</span><div class="what"><b>Cross-chain prices compared live <span class="status ok">Ran</span></b><p>Price estimates kept on each chain were compared across chains on live data, and the cross-chain engine planned real candidates from them. Every plan stopped where working capital is needed, as designed.</p></div></div>
-        <div class="row"><span class="when">2026-11</span><div class="what"><b>A trade through a scoped vault <span class="status ok">Landed</span></b><p>A Safe with a tightly scoped role traded part of its inventory exactly as simulated. Every attempt to step outside the role was refused by the role itself.</p></div></div>
-        <div class="row"><span class="when">2026-11</span><div class="what"><b>The two-key path, end to end <span class="status stop">Stopped by its own check</span></b><p>Both signers up, a trade planned and simulated as its two transactions and handed to the sender. The staleness check stopped it because the machine had fallen too far behind the chain, and nothing was signed. That is the right outcome, and it names the next step.</p></div></div>
-        <div class="row"><span class="when">2026-11</span><div class="what"><b>Loss limits switched on <span class="status ok">Live</span></b><p>A drawdown limit against the capital allocated to each chain, and a limit on how lopsided inventory may become, now run on every trade decision. A breach halts trading.</p></div></div>
-      </div>
-      <div class="notice"><b>Not yet:</b> no trade on a real network with real money, and no live record of returns.</div>
-    </section>
-
     <section class="section" id="competition">
       <div class="section-head"><span class="section-num">#04</span><h2 class="section-title">The competition</h2><span class="section-note">From published research</span></div>
       <p class="section-intro"><strong>On one chain, everyone runs the same trades, and the race to win them hands most of the profit to the house.</strong> Between chains the contest is different: nobody wins by outbidding, and that is the contest this system is built for.</p>
@@ -202,55 +219,33 @@
       </div>
       <p class="aside">Sources: Öz et al., <em>Cross-chain arbitrage: the next frontier of MEV</em> (2025); Gogol et al., <em>Cross-rollup MEV</em> (2024); Wu and Öz, <em>To wait or to probe</em> (2026); EigenPhi (2023).</p>
     </section>
-
-    <section class="section" id="thinking">
-      <div class="section-head"><span class="section-num">#05</span><h2 class="section-title">Where the thinking has moved</h2><span class="section-note">November 2026</span></div>
-      <p class="section-intro">The first version found the trades everyone looks for. The plan has moved past that: find gaps by their cause, prove them on history, and run everything as one loop.</p>
-      <div class="fig-pair">
-        <figure class="figure" aria-labelledby="fig-loop-cap">
-          <svg viewBox="0 0 320 320" role="img" aria-label="The loop: map, vet, declare, find, prove, decide, route, execute, record, learn">
-            <circle class="ln-soft" cx="160" cy="160" r="112"/>
-            <g class="orbit"><circle class="f-green" cx="160" cy="48" r="5"/></g>
-            <g>
-              <circle class="f-elev" cx="160" cy="48" r="4"/><text x="160" y="32" text-anchor="middle" class="t-sm t-hi">map</text>
-              <circle class="f-elev" cx="226" cy="69" r="4"/><text x="238" y="62" class="t-sm">vet</text>
-              <circle class="f-elev" cx="267" cy="125" r="4"/><text x="279" y="122" class="t-sm">declare</text>
-              <circle class="f-elev" cx="267" cy="195" r="4"/><text x="279" y="204" class="t-sm">find</text>
-              <circle class="f-elev" cx="226" cy="251" r="4"/><text x="238" y="264" class="t-sm t-green">prove</text>
-              <circle class="f-elev" cx="160" cy="272" r="4"/><text x="160" y="294" text-anchor="middle" class="t-sm">decide</text>
-              <circle class="f-elev" cx="94" cy="251" r="4"/><text x="82" y="264" text-anchor="end" class="t-sm">route</text>
-              <circle class="f-elev" cx="53" cy="195" r="4"/><text x="41" y="204" text-anchor="end" class="t-sm">execute</text>
-              <circle class="f-elev" cx="53" cy="125" r="4"/><text x="41" y="122" text-anchor="end" class="t-sm">record</text>
-              <circle class="f-elev" cx="94" cy="69" r="4"/><text x="82" y="62" text-anchor="end" class="t-sm">learn</text>
-            </g>
-            <text x="160" y="154" text-anchor="middle" class="t-hi t-lg">one loop</text>
-            <text x="160" y="174" text-anchor="middle" class="t-dim">exact simulation decides</text>
-          </svg>
-          <figcaption class="fig-cap" id="fig-loop-cap"><b>One loop holds it together.</b> Map the market, vet what is found, declare it, find opportunities, prove each by exact simulation, decide under the risk limits, route, execute, record, and learn from the record.</figcaption>
-        </figure>
-        <div class="cards one">
-          <div class="card"><span class="k">Finding</span><h3>Look for why a gap exists</h3><p>Price gaps have a small number of causes, such as two markets that update on different clocks, or one asset priced under two different rules. The system is moving to search by cause rather than by the patterns everyone scans, so a known strategy becomes a label on what was found, and a profitable path that matches no known pattern is recorded rather than missed.</p><div class="chips"><i class="chip design">Designed</i></div></div>
-          <div class="card"><span class="k">Protection</span><h3>Hedge the book, not each trade</h3><p>A perpetual-futures venue was researched as a hedge. Its fee is the size of the gaps, so hedging every trade would spend the edge. Hedging the inventory's net exposure, and capping a leg that settles alone, does not.</p><div class="chips"><i class="chip design">Researching</i></div></div>
-          <div class="card"><span class="k">Evidence</span><h3>Prove it on real-network history first</h3><p>Replay past blocks through the same exact simulator and label every opportunity: who took it, how, and what they paid. Real-market evidence with no capital at risk.</p><div class="chips"><i class="chip built">Next milestone</i></div></div>
-        </div>
+    <section class="section" id="log">
+      <div class="section-head"><span class="section-num">#05</span><h2 class="section-title">The progress so far</h2><span class="section-note">Real networks, test network</span></div>
+      <div class="figure capbar" aria-label="59 capabilities by stage">
+        <div class="bar" role="img" aria-label="3 research-gated, 22 designed, 12 built, 8 wired, 11 run on live chain data, 3 sent on testnet, 0 live on mainnet"><span class="s-gate"></span><span class="s-design"></span><span class="s-built"></span><span class="s-wired"></span><span class="s-ran"></span><span class="s-sent"></span></div>
+        <div class="keys"><span><i class="s-sent"></i><b>3</b> sent transactions on a test network</span><span><i class="s-ran"></i><b>11</b> ran on live chain data</span><span><i class="s-wired"></i><b>8</b> switched on</span><span><i class="s-built"></i><b>12</b> built, not switched on</span><span><i class="s-design"></i><b>22</b> designed</span><span><i class="s-gate"></i><b>3</b> waiting on research</span></div>
+        <p class="fig-cap"><b>All 59 capabilities, by how far each has got.</b> Each stage is worked out from the code, from what the running program calls and from its own records every time the project is built, never typed in. None is live with real money yet.</p>
       </div>
-      <div class="cards three">
-        <div class="card"><span class="k">Learning</span><h3>A model that can only miss</h3><p>History trains a model that suggests where to look. The simulation and the safety checks decide, so a wrong suggestion costs a missed trade, never a bad one.</p><div class="chips"><i class="chip design">Designed</i></div></div>
-        <div class="card"><span class="k">Coverage</span><h3>The whole market, vetted continuously</h3><p>Protocols are discovered from the chains and quarantined until checked. Any upgrade to one in use stops trading on it until reviewed.</p><div class="chips"><i class="chip live">Upgrade watch: live</i><i class="chip design">Discovery: designed</i></div></div>
-        <div class="card"><span class="k">Capital</span><h3>Funding forms that never leave the owner</h3><p>A vault per chain is built. Borrowing through that vault's role, delegated credit, and a partner's own vault with the split paid on chain are designed.</p><div class="chips"><i class="chip live">Vault: built</i><i class="chip design">The rest: designed</i></div></div>
+      <div class="rows">
+        <div class="row"><span class="when">2026-10</span><div class="what"><b>Dry runs on five real networks <span class="status ok">Ran</span></b><p>The whole path, from a new block to a trade ready to sign, ran on the live heads of all five real networks, sending nothing. Every refusal was recorded with its reason.</p></div></div>
+        <div class="row"><span class="when">2026-10</span><div class="what"><b>First live trades <span class="status ok">Landed</span></b><p>Found, simulated, signed and landed arbitrage trades on Base's public test network, each landed trade profitable after gas and every receipt field checked against the chain. Reverted attempts are counted too, because a revert still costs gas.</p></div></div>
+        <div class="row"><span class="when">2026-11</span><div class="what"><b>The same asset, proven across chains <span class="status ok">Ran</span></b><p>Before it compares a price on two chains, the system proves from the chains themselves that the two tokens are one asset. Most assets it sees on several chains are proven; the rest are refused for cross-chain work until they are.</p></div></div>
+        <div class="row"><span class="when">2026-11</span><div class="what"><b>Cross-chain prices compared live <span class="status ok">Ran</span></b><p>Price estimates kept on each chain were compared across chains on live data, and the cross-chain engine planned real candidates from them. Every plan stopped where working capital is needed, as designed.</p></div></div>
+        <div class="row"><span class="when">2026-11</span><div class="what"><b>A trade through a scoped vault <span class="status ok">Landed</span></b><p>A Safe with a tightly scoped role traded part of its inventory exactly as simulated. Every attempt to step outside the role was refused by the role itself.</p></div></div>
+        <div class="row"><span class="when">2026-11</span><div class="what"><b>The two-key path, end to end <span class="status stop">Stopped by its own check</span></b><p>Both signers up, a trade planned and simulated as its two transactions and handed to the sender. The staleness check stopped it because the machine had fallen too far behind the chain, and nothing was signed. That is the right outcome, and it names the next step.</p></div></div>
+        <div class="row"><span class="when">2026-11</span><div class="what"><b>Loss limits switched on <span class="status ok">Live</span></b><p>A drawdown limit against the capital allocated to each chain, and a limit on how lopsided inventory may become, now run on every trade decision. A breach halts trading.</p></div></div>
       </div>
+      <div class="notice"><b>Next:</b> the first real-money trades, beside a live node, with every transaction published net of gas.</div>
     </section>
-
     <section class="section" id="blockers">
-      <div class="section-head"><span class="section-num">#06</span><h2 class="section-title">What holds it back</h2><span class="section-note">None of it is code</span></div>
+      <div class="section-head"><span class="section-num">#06</span><h2 class="section-title">What gets it live faster</h2><span class="section-note">Each one is something a partner can supply</span></div>
       <div class="blockers">
-        <div class="blocker"><span class="sev crit">Critical</span><div><b>The machine</b><p>The development machine cannot host a node, so it reads the chain over the network. On Base, with a block every fifth of a second, it was measured a couple of hundred blocks behind against a <span class="num">10-block</span> safety window. That figure was taken on an older, slower access plan and is being measured again, but no network plan reaches a node's speed. The fix is a bare-metal server per chain, about <span class="num">$456/month</span> for the first and <span class="num">~$1,600/month</span> for four. <a class="more" href="architecture.html#request">The server layout is available on request →</a></p></div></div>
-        <div class="blocker"><span class="sev crit">Critical</span><div><b>Capital</b><p>The single-chain engine needs only gas, and that is not where the edge is. The cross-chain engine, the solver fills and later market making all need working capital on each chain. That part is built, plans real candidates from live data, and stops at exactly this point.</p></div></div>
-        <div class="blocker"><span class="sev high">High</span><div><b>Chain access for sending</b><p>Private routes that put a trade straight into a sequencer or a block builder instead of the public queue, some of them paid. Until the nodes exist it also reads through a paid plan at a small tier, which a long live run would outgrow.</p></div></div>
-        <div class="blocker"><span class="sev high">High</span><div><b>The AI bill</b><p>One person builds this with an AI coding system, and its plan tier sets the pace. A better plan is the cheapest way to make everything move faster.</p></div></div>
+        <div class="blocker"><span class="sev crit">First</span><div><b>A server beside the node</b><p>The system is built to run beside each network's node. Until it has one, it reads the chain over the network from a development machine. On Base, with a block every fifth of a second, it was measured a couple of hundred blocks behind against a <span class="num">10-block</span> safety window. That figure was taken on an older, slower access plan and is being measured again, but no network plan reaches a node's speed. The fix is a bare-metal server per chain, about <span class="num">$456/month</span> for the first and <span class="num">~$1,600/month</span> for four. <a class="more" href="architecture.html#request">The server layout is available on request →</a></p></div></div>
+        <div class="blocker"><span class="sev crit">First</span><div><b>Working capital</b><p>The single-chain engine needs only gas. The cross-chain engine, the solver fills and later market making use working capital on each chain, and that is where the returns are designed to come from. The cross-chain engine is built and already plans real trades from live prices; capital is what turns those plans into trades.</p></div></div>
+        <div class="blocker"><span class="sev high">Next</span><div><b>Private routes for sending</b><p>Routes that put a trade straight into a sequencer or a block builder instead of the public queue, some of them paid. Until the nodes are in place, a larger chain-data plan carries the live runs.</p></div></div>
+        <div class="blocker"><span class="sev high">Next</span><div><b>A larger AI plan</b><p>The build runs on an AI coding system, and its plan sets the pace. A larger plan is the cheapest way to make everything move faster.</p></div></div>
       </div>
     </section>
-
     <section class="section" id="milestones">
       <div class="section-head"><span class="section-num">#07</span><h2 class="section-title">Milestones</h2><span class="section-note">Timed from when each one's need is met</span></div>
       <p class="section-intro">Two tracks. <strong>The first proves the whole system works together before any trading capital is at risk:</strong> every part switched on, trained on real history, and tested under stress against rivals. It still needs a small monthly build budget: the AI plan the work runs on, one server, and access to chain data. <strong>The second puts it on real networks</strong>, one need at a time. Each milestone says how anyone can check it is done, and times run from the day the thing it waits on is in place.</p>
@@ -267,13 +262,12 @@
         <li><span class="dot-m" aria-hidden="true"></span><div class="body"><div class="head"><b>The other chains</b><span class="when">One at a time</span></div><p>Each chain added the same way, each with its own record.</p><span class="check"><b>Check:</b> that chain's record.</span></div></li>
       </ol>
     </section>
-
     <section class="section" id="help">
       <div class="section-head"><span class="section-num">#08</span><h2 class="section-title">Work with me</h2><span class="section-note">Four ways in</span></div>
       <p class="section-intro">The facts on this page are the same for everyone. What I ask for depends on who you are.</p>
       <div class="cards">
         <div class="card"><span class="k">A trading firm</span><h3>Build it with you</h3><p>If you already trade on chain, I would rather bring the system to you than spend a year arriving where you already are. It runs on your infrastructure and your capital, and the terms follow a real-network record.</p></div>
-        <div class="card"><span class="k">A backer or a syndicate</span><h3>Fund a defined test</h3><p>A test of fixed length, measured the way everything here is already measured. The capital sits in a vault you own; the trading key can trade and cannot withdraw. A profit split is agreed once the numbers are real.</p></div>
+        <div class="card"><span class="k">A backer or a syndicate</span><h3>Fund a defined test</h3><p>A test of fixed length, measured the way everything here is already measured. The capital sits in a vault you own; the trading key can trade and cannot withdraw. Limits on the size and price of every trade are in place before your capital goes in. A profit split is agreed once the numbers are real.</p></div>
         <div class="card"><span class="k">An individual</span><h3>Fund the next step</h3><p>One node server for one chain and a starting balance for the first real-money trades. A few hundred dollars a month of hardware, not a research budget.</p></div>
         <div class="card"><span class="k">Infrastructure and ecosystem teams</span><h3>Help in kind</h3><p>A node server, private chain access or AI credits for one chain for six months, against a public write-up of what ran on it.</p></div>
       </div>
@@ -285,6 +279,13 @@
         <div class="line"><span class="key">Discord</span><span class="val">white_fox0767</span></div>
       </div>
     </section>
+
+
+
+
+
+
+
 
   </div>
 </main>
