@@ -35,7 +35,7 @@
 </header>
 
 <div class="statusbar">
-  <div class="wrap"><span class="dot" aria-hidden="true"></span><span>Proven on a public test network. Next: every part working together and a replay of real-network history, then a node server for the first real-money trade.</span><span class="upd">Updated November 2026</span></div>
+  <div class="wrap"><span class="dot" aria-hidden="true"></span><span>Proven on a public test network. Next: every part working together and a replay of real-network history, then a node server for the first real-money trade.</span><span class="upd">Updated December 2026</span></div>
 </div>
 
 <main id="top">
@@ -85,7 +85,7 @@
         <div class="stat-grid">
           <div class="stat"><div class="v">5</div><span class="l">Chains the system is built for</span></div>
           <div class="stat"><div class="v">1</div><span class="l">Public test network traded, exact to the smallest unit</span></div>
-          <div class="stat"><div class="v">14 / 59</div><span class="l">Capabilities that have run on live chain data</span></div>
+          <div class="stat"><div class="v">14 / 60</div><span class="l">Capabilities that have run on live chain data</span></div>
           <div class="stat"><div class="v">+2 wk</div><span class="l">From a server to running beside a live node</span></div>
         </div>
       </div>
@@ -158,7 +158,7 @@
         <div class="card"><h3>Built to run inside the node</h3><p>Most bots ask a node for data over the network and are always a little behind. This is built to run as an extension inside the node software on Ethereum, Base and Optimism, and beside the node on the same machine on Arbitrum and BNB Chain. Until the servers exist it reads over the network.</p></div>
         <div class="card"><h3>Every trade simulated exactly</h3><p>Before anything is sent, the trade is run against the chain's current state on the same virtual machine the chain uses. If the result is off by the smallest unit, it is not sent.</p></div>
         <div class="card"><h3>One small contract, money through doors</h3><p>A single contract with no stored state carries out each trade. Value moves only through an exchange's own entry functions, checked when the trade is built.</p></div>
-        <div class="card"><h3>Two keys and a scoped vault</h3><p>A one-transaction trade takes one key. Anything that settles in two parts needs a second, independent signer. Inventory sits in a Safe, and the trading key gets only a narrow role over it.</p></div>
+        <div class="card"><h3>Two keys and a scoped vault</h3><p>A one-transaction trade takes one key. Anything that settles in two parts needs a second, independent signer. Inventory sits in a Safe, and only the two-party signer gets a narrow role over it, so no single machine can move it.</p></div>
         <div class="card wide"><h3>Every claim names its check</h3><p>A ledger records every assumption the system rests on, marked verified, unverified or falsified, with the test that decides it. Its tools are built to tell "nothing was there" apart from "I could not look", because most tools print the same silence for both.</p></div>
       </div>
       <div class="cards three">
@@ -267,7 +267,7 @@
       <p class="section-intro">The facts on this page are the same for everyone. What I ask for depends on who you are.</p>
       <div class="cards">
         <div class="card"><span class="k">A trading firm</span><h3>Build it with you</h3><p>If you already trade on chain, I would rather bring the system to you than spend a year arriving where you already are. It runs on your infrastructure and your capital, and the terms follow a real-network record.</p></div>
-        <div class="card"><span class="k">A backer or a syndicate</span><h3>Fund a defined test</h3><p>A test of fixed length, measured the way everything here is already measured. The capital sits in a vault you own; the trading key can trade and cannot withdraw. Limits on the size and price of every trade are in place before your capital goes in. A profit split is agreed once the numbers are real.</p></div>
+        <div class="card"><span class="k">A backer or a syndicate</span><h3>Fund a defined test</h3><p>A test of fixed length, measured the way everything here is already measured. The capital sits in a vault you own; the trading side can trade and cannot withdraw. Limits on the size and price of every trade are in place before your capital goes in. A profit split is agreed once the numbers are real.</p></div>
         <div class="card"><span class="k">An individual</span><h3>Fund the next step</h3><p>One node server for one chain and a starting balance for the first real-money trades. A few hundred dollars a month of hardware, not a research budget.</p></div>
         <div class="card"><span class="k">Infrastructure and ecosystem teams</span><h3>Help in kind</h3><p>A node server, private chain access or AI credits for one chain for six months, against a public write-up of what ran on it.</p></div>
       </div>
