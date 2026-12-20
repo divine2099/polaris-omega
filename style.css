@@ -244,3 +244,6 @@ figcaption { font-size: var(--t-xs); color: var(--ink-2); }
 @media (prefers-reduced-motion: no-preference) {
   .btn, .copy { transition: filter 0.15s ease, border-color 0.15s ease; }
 }
+
+.prose { margin-top: var(--s5); max-width: var(--measure); display: grid; gap: var(--s3); }
+.prose p { line-height: 1.6; color: var(--ink-2); }
